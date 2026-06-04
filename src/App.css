@@ -1,0 +1,130 @@
+:root {
+  font-family: "Segoe UI", Roboto, system-ui, sans-serif;
+  background-color: #f4f6f9;
+  color: #2d3748;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.main-title {
+  text-align: center;
+  color: #1a202c;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  letter-spacing: -0.5px;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+  border: 1px solid #e2e8f0;
+}
+
+.btn-exercise {
+  background-color: #f7fafc;
+  color: #4a5568;
+  border: 1px solid #e2e8f0;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-exercise:hover {
+  background-color: #edf2f7;
+  color: #1a202c;
+  border-color: #cbd5e0;
+}
+
+.btn-exercise.active {
+  background-color: #3182ce;
+  color: #ffffff;
+  border-color: #3182ce;
+  box-shadow: 0 4px 10px rgba(49, 130, 206, 0.3);
+  transform: translateY(-1px);
+}
+
+.conteudo {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  min-height: 250px;
+}
+
+.conteudo h2 {
+  margin-top: 0;
+  color: #1a202c;
+  font-size: 1.6rem;
+  border-bottom: 2px solid #f7fafc;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.conteudo form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+  align-items: flex-start;
+}
+
+.conteudo input {
+  padding: 11px 16px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s;
+  background-color: #ffffff;
+  min-width: 220px;
+}
+
+.conteudo input:focus {
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.15);
+}
+
+.conteudo form button[type="submit"] {
+  background-color: #38a169;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.conteudo form button[type="submit"]:hover {
+  background-color: #2f855a;
+}
+
+.conteudo div[style*="border"] {
+  background-color: #f7fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 8px !important;
+  color: #2d3748 !important;
+  padding: 20px !important;
+}
